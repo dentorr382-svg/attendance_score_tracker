@@ -1,9 +1,10 @@
 {
+  "id": "/attendance_score_tracker/",
   "name": "Class & Test Score Tracker",
   "short_name": "Score Tracker",
   "description": "Guided sequence class roster, attendance (P/A/E), grading, and reports.",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/attendance_score_tracker/",
+  "scope": "/attendance_score_tracker/",
   "display": "standalone",
   "background_color": "#f4f6fb",
   "theme_color": "#4338ca",

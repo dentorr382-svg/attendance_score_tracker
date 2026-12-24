@@ -1,4 +1,4 @@
-const CACHE_NAME = 'class-score-tracker-v6';
+const CACHE_NAME = 'attendance-score-tracker-v7';
 const CORE_ASSETS = [
   './',
   './index.html',
