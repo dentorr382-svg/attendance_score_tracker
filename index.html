@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#4338ca" />
+  <link rel="manifest" href="./manifest.json" />
   <title>Class &amp; Test Score Tracker</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js"></script>
@@ -1232,6 +1233,12 @@
         }
       });
 
+
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('./sw.js').catch(function () {});
+        });
+      }
       document.addEventListener('DOMContentLoaded', function () { loadState(); renderAll(); });
     })();
   </script>
